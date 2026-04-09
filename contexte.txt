@@ -1,0 +1,247 @@
+# 🚀 PROJECT CONTEXT — SaaS Marketplace Landing Page
+
+## 1. 🧠 PROJECT OVERVIEW
+
+We are building a **premium SaaS marketplace landing page**.
+
+This platform provides multiple SaaS tools for businesses, including:
+
+* Inventory & sales management
+* Laundry/pressing management
+* Other business tools (modular SaaS ecosystem)
+
+The landing page is the **main acquisition channel** and must be:
+
+* Highly converting
+* Visually premium
+* Technically clean
+* Scalable for future features
+
+---
+
+## 2. 🎯 OBJECTIVES
+
+* Convert visitors into users (free trial or signup)
+* Clearly present multiple SaaS products without confusion
+* Build trust and credibility
+* Showcase product quality through design
+
+---
+
+## 3. 👥 TARGET USERS
+
+* Small and medium business owners
+* Retail shop owners
+* Laundry/pressing business owners
+* Entrepreneurs in emerging markets
+
+They need:
+
+* Simplicity
+* Clarity
+* Mobile accessibility
+* Reliable tools
+
+---
+
+## 4. 🎨 DESIGN SYSTEM
+
+### Color Palette
+
+* Primary: #0B0B0F (deep black)
+* Secondary: #111118
+* Accent: gradients (purple, blue, subtle neon)
+* Text:
+
+  * Primary: #FFFFFF
+  * Secondary: #A1A1AA
+
+### Style
+
+* Premium SaaS (Stripe / Linear / Vercel level)
+* Glassmorphism (subtle)
+* Soft glow effects
+* Depth with layered backgrounds
+* Minimal but rich
+
+### Typography
+
+* Font: Inter (or similar modern sans-serif)
+* Bold headings
+* Clean readable body
+
+---
+
+## 5. ✨ ANIMATION GUIDELINES
+
+Use **Framer Motion**.
+
+### Required animations:
+
+* Scroll reveal (fade + slide up)
+* Staggered card animations
+* Hover effects (lift + glow)
+* Smooth transitions (no abrupt changes)
+
+### Signature effect:
+
+**Animated mosaic/grid background**
+
+* Subtle moving tiles or light blocks
+* Parallax on scroll
+* Low opacity, not distracting
+
+---
+
+## 6. 🧱 PAGE STRUCTURE
+
+### HERO
+
+* Strong headline
+* Subheadline
+* CTA buttons
+* Animated background
+* Visual elements (mockups or abstract UI)
+
+---
+
+### SOLUTIONS SECTION
+
+Display SaaS products:
+
+* Inventory Management
+* Laundry Management
+* Others (scalable)
+
+Each card:
+
+* Icon
+* Title
+* Short description
+* Hover animation
+* CTA
+
+---
+
+### FEATURES / VALUE
+
+3–4 key benefits:
+
+* Easy to use
+* Cloud-based
+* Accessible anywhere
+* Built for growing businesses
+
+---
+
+### PRODUCT SHOWCASE
+
+* UI previews
+* Carousel or animated transitions
+* Modern presentation
+
+---
+
+### TESTIMONIALS
+
+* Minimal but credible
+* Clean card layout
+
+---
+
+### FINAL CTA
+
+* Strong conversion section
+* Clear action button
+
+---
+
+## 7. ⚙️ TECH STACK
+
+* Next.js (App Router)
+* Tailwind CSS
+* Framer Motion
+* TypeScript
+
+---
+
+## 8. 🧩 CODE ARCHITECTURE
+
+/components
+
+* Hero.tsx
+* Solutions.tsx
+* Features.tsx
+* Showcase.tsx
+* Testimonials.tsx
+* CTA.tsx
+
+/app
+
+* page.tsx
+* layout.tsx
+
+---
+
+## 9. 📱 RESPONSIVENESS
+
+* Mobile-first
+* Tablet optimized
+* Desktop premium layout
+
+---
+
+## 10. 🚫 CONSTRAINTS
+
+* No clutter
+* No outdated UI patterns
+* No heavy animations that hurt performance
+* Avoid generic/basic layouts
+
+---
+
+## 11. 🏆 QUALITY STANDARD
+
+The result must feel like:
+
+* A funded startup landing page
+* A top-tier SaaS product
+* Production-ready UI
+
+Reference level:
+
+* Stripe
+* Vercel
+* Linear
+
+---
+
+## 12. 🧠 BEHAVIOR INSTRUCTIONS (VERY IMPORTANT)
+
+You must:
+
+* Think like a senior frontend engineer + product designer
+* Prioritize clarity and conversion
+* Write clean, maintainable code
+* Use reusable components
+* Keep design consistent across sections
+
+Always prefer:
+
+* Simplicity over complexity
+* Elegance over excess
+* Performance over visual noise
+
+---
+
+## 13. 🚀 FUTURE SCALABILITY
+
+The design should allow:
+
+* Adding more SaaS products easily
+* Adding authentication pages later
+* Transitioning into a full SaaS dashboard
+
+---
+
+## END OF CONTEXT

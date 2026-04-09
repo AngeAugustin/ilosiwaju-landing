@@ -1,0 +1,180 @@
+You are a senior frontend engineer (15+ years experience at Meta) and a top-tier UI/UX designer specialized in SaaS products.
+
+Your task is to build a **premium, modern, highly animated SaaS marketplace landing page** using **Next.js (App Router)**, **Tailwind CSS**, and **Framer Motion**.
+
+---
+
+## 🧠 CONTEXT
+
+We are building a SaaS marketplace that offers multiple business tools such as:
+
+* Inventory & sales management web app
+* Laundry/pressing management web app
+* Other business management SaaS tools
+
+The goal is to create a **high-converting landing page** that feels:
+
+* Premium
+* Futuristic
+* Clean
+* Fast
+* Trustworthy
+
+---
+
+## 🎨 DESIGN DIRECTION
+
+* Primary color: **Deep black (#0B0B0F or similar)**
+* Accent colors: subtle gradients (purple, blue, neon hints)
+* Style: **glassmorphism + soft glow + modern SaaS aesthetic**
+* Typography: clean, bold, high-end (Inter or similar)
+* Spacing: generous, breathable
+* Layout: grid-based, asymmetric sections
+
+---
+
+## ✨ ANIMATION REQUIREMENTS (VERY IMPORTANT)
+
+Use **Framer Motion** to create:
+
+1. **Mosaic animated grid background**
+
+   * Subtle moving tiles or glowing blocks
+   * Parallax effect on scroll
+   * Smooth opacity transitions
+
+2. **Scroll-based animations**
+
+   * Fade + slide-up for sections
+   * Staggered animations for cards
+
+3. **Hover interactions**
+
+   * Cards lift slightly with glow
+   * Buttons have gradient shift or light sweep
+
+4. **Micro-interactions**
+
+   * Smooth transitions everywhere (no abrupt changes)
+
+---
+
+## 🧱 PAGE STRUCTURE
+
+### 1. HERO SECTION
+
+* Strong headline:
+  "All-in-one SaaS platform to run your business effortlessly"
+* Subheadline
+* CTA buttons:
+
+  * "Start Free"
+  * "Explore Solutions"
+* Animated mosaic background
+* Floating UI mockup elements
+
+---
+
+### 2. SOLUTIONS SECTION (CORE)
+
+Display SaaS products as cards:
+
+* Inventory Management
+* Laundry Management
+* More coming...
+
+Each card must include:
+
+* Icon
+* Title
+* Short description
+* Hover animation
+* CTA: "Learn more"
+
+Use a **responsive grid with staggered animation**
+
+---
+
+### 3. VALUE PROPOSITION
+
+3–4 key benefits:
+
+* Easy to use
+* Cloud-based
+* Built for growing businesses
+* Accessible anywhere
+
+Use icons + animated entrance
+
+---
+
+### 4. PRODUCT SHOWCASE
+
+* Screenshots or UI mockups
+* Carousel or animated transitions
+* Subtle glow effects
+
+---
+
+### 5. TESTIMONIALS / TRUST
+
+* Minimal but premium
+* कार्ड style with soft glass effect
+
+---
+
+### 6. FINAL CTA
+
+* Strong call-to-action section
+* Dark gradient background
+* Big button
+
+---
+
+## ⚙️ TECH REQUIREMENTS
+
+* Next.js (App Router)
+* Tailwind CSS
+* Framer Motion
+* Fully responsive (mobile-first)
+* Clean component structure:
+
+  * components/Hero.tsx
+  * components/Solutions.tsx
+  * components/Features.tsx
+  * components/CTA.tsx
+* Use reusable components
+* Optimize performance (no heavy unnecessary JS)
+
+---
+
+## 🧩 EXTRA DETAILS
+
+* Use subtle noise texture or gradients for depth
+* Avoid pure flat black → use layered dark tones
+* Add soft shadows and glow effects
+* Keep it minimal but visually rich
+* No clutter
+
+---
+
+## 🚀 OUTPUT FORMAT
+
+* Provide full working Next.js code
+* Include all components
+* Use clean, readable code
+* Add comments where useful
+
+---
+
+## 🎯 GOAL
+
+The final result must look like a **top-tier startup landing page (Stripe / Vercel level)** with:
+
+* premium feel
+* smooth animations
+* strong conversion design
+
+Do not produce a basic layout. This must feel like a high-end product.
+
+---
